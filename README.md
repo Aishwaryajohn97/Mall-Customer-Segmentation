@@ -98,25 +98,6 @@ Customers were grouped into 5 distinct segments using **K-Means Clustering**.
 
 ---
 
-## 🗃️ Project Folder Structure
-Mall-Customer-Segmentation/
-├── data/
-│ └── Mall_Customers.csv
-├── notebooks/
-│ └── mall_customer_segmentation.ipynb
-├── reports/
-│ ├── gender_distribution.png
-│ ├── age_distribution.png
-│ ├── income_distribution.png
-│ ├── spending_score_distribution.png
-│ ├── income_vs_spending.png
-│ ├── customer_segments_2D.png
-│ └── customer_segments_3D.png
-└── README.md
-
-
----
-
 ## 🛠️ Tools & Technologies Used
 - **Python** 🐍  
 - **Pandas**, **NumPy** – Data analysis  
