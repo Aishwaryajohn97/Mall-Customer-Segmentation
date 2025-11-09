@@ -3,7 +3,6 @@
 </p>
 
 # 🛍️ Mall Customer Segmentation Analysis
-# 🛍️ Mall Customer Segmentation Analysis
 
 ### 🎯 Project Overview
 This project analyzes customer behavior for a shopping mall using clustering techniques to segment customers into distinct groups based on **Age**, **Annual Income**, and **Spending Score**.  
